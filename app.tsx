@@ -46,4 +46,30 @@ return (
 )
 };
 
+
+const students = [
+  { name: "Muzammil", batch: 22, isActive: true, id: 34235 },
+  { name: "ahmed", batch: 22, isActive: false, id: 345435 },
+  { name: "bilal", batch: 22, isActive: true, id: 14323 },
+]
+const App = () => {
+  return (
+    <div>
+      <h1>Students</h1>
+      <ul>
+        {
+          students.map(({ name, batch = 22, isActive, id }, index) => (
+            <li className='list-item' key={`${id}-${index}`}>
+              <p>name: {name}</p>
+              <p>batch: {batch}</p>
+              <button style={{ backgroundColor: isActive ? "red" : "green", color: 'white' }}>
+                {isActive ? "Deactivate" : "Activate"}</button>
+            </li>
+          ))}
+      </ul>
+    </div>
+  );
+};
+
+
 export default App;
