@@ -72,4 +72,21 @@ const App = () => {
 };
 
 
+const students = [
+  { name: "Muzammil", batch: 22, isActive: true, id: 34235 },
+  { name: "ahmed", batch: 22, isActive: false, id: 345435 },
+  { name: "bilal", batch: 22, isActive: true, id: 14323 },
+];
+import Students from './components/students';
+
+const App = () => {
+  return (
+    <div>
+      <h1>Students</h1>
+  <Students students={students}/>
+    </div>
+  );
+};
+
+
 export default App;
